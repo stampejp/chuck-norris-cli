@@ -1,4 +1,5 @@
 # AGENTS.md — AI assistant context for Chuck Norris CLI
+Jacob Stamper, Midterm Project, IS4010-001
 
 ## Project overview
 A Python CLI named `chuck` that interacts with the Chuck Norris Jokes API (https://api.chucknorris.io) to fetch random jokes, list categories, and search jokes. Designed for coursework: use argparse, pytest, and GitHub Actions.
